@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Event Registration</title>
+    <link rel="stylesheet" href="gk.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Student Event Registration</h2>
+
+    <form id="registrationForm">
+
+        <h3>Login Details</h3>
+
+        <label>Username:</label>
+        <input type="text" id="username" required>
+
+        <label>Password:</label>
+        <input type="password" id="password" required>
+
+        <button type="button" onclick="validateLogin()">
+            Validate Login
+        </button>
+
+        <p id="loginMessage"></p>
+
+        <hr>
+
+        <fieldset id="studentDetails" disabled>
+            <legend>Student Details</legend>
+
+            <label>Student Name:</label>
+            <input type="text" id="studentName" required>
+
+            <label>Email:</label>
+            <input type="email" id="email" required>
+
+            <label>Age:</label>
+            <input type="number" id="age" required>
+
+            <label>Phone:</label>
+            <input type="tel" id="phone" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" id="dob" required>
+
+            <label>Gender:</label>
+            <select id="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <label>Department:</label>
+            <select id="dept" required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+            </select>
+
+            <label>Event:</label>
+            <select id="event" required>
+                <option value="">Select Event</option>
+                <option>Paper Presentation</option>
+                <option>Web Designing</option>
+                <option>Quiz Competition</option>
+                <option>Coding Competition</option>
+                <option>Workshop</option>
+            </select>
+
+            <label>Address:</label>
+            <textarea id="address" required></textarea>
+
+            <button type="submit">Submit</button>
+        </fieldset>
+
+        <p id="successMessage"></p>
+
+    </form>
+
+</div>
+
+<script src="gk.js"></script>
+
+</body>
+</html>
